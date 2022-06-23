@@ -1,7 +1,7 @@
 =Installation=
 ==PostgreSQL in RHEL 9==
 
-====Install PostgreSQL: ''https://www.postgresql.org/download/linux/redhat/''====
+===Install PostgreSQL: ''https://www.postgresql.org/download/linux/redhat/''===
  # Install the repository RPM:
  sudo dnf install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-9-x86_64/pgdg-redhat-repo-latest.noarch.rpm
  # Install PostgreSQL:
@@ -11,5 +11,15 @@
  sudo systemctl enable postgresql-14
  sudo systemctl start postgresql-14
 
-====Find postgresql.conf====
+===Find postgresql.conf===
  sudo find / -name postgresql.conf
+
+===To allow connections from external pgAdmin===
+Uncomment the ''listen_addresses'' line and change it to 
+ listen_addresses = '*'
+
+[[https://user-images.githubusercontent.com/58229529/175388434-3321c372-7117-4ba4-b1d8-8ed16ed242bc.png]]
+
+===Schema Path (Common)===
+[[https://user-images.githubusercontent.com/58229529/175393907-b331d27b-e0e9-449b-a48f-2b71112e5674.png]]
+
