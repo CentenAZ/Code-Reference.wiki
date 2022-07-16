@@ -23,3 +23,5 @@ Uncomment the ''listen_addresses'' line and change it to
 ===Schema Path (Common)===
 [[https://user-images.githubusercontent.com/58229529/175393907-b331d27b-e0e9-449b-a48f-2b71112e5674.png]]
 
+===Open PostgreSQL for public access===
+ sudo firewall-cmd --zone=public --add-port=5432/tcp --permanent
