@@ -25,3 +25,11 @@ Uncomment the ''listen_addresses'' line and change it to
 
 ===Open PostgreSQL for public access===
  sudo firewall-cmd --zone=public --add-port=5432/tcp --permanent
+Find the ''pg_hba.conf'' file and add the appropriate line for host access
+ sudo find / -name pg_hba.conf
+
+'''''Only for allowing all connections'''''
+ # IPv4 local connections:
+ host    all             all             0.0.0.0/0            trust
+'''''Else enter appropriate address'''''
+ host    all             all             [ip address]/[subnet mask]            trust
