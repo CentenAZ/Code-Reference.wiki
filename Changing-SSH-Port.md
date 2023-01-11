@@ -1,0 +1,15 @@
+# Changing SSH Port
+
+Change the port line in `/etc/ssh/sshd_config`
+
+    #Port 22
+to
+
+    Port <port>
+
+
+***
+
+In RHEL/Fedora, SELinux has to acknowledge the change in port.
+
+    sudo semanage port -a -t ssh_port_t -p tcp 977
