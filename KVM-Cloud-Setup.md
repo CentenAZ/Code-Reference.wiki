@@ -12,3 +12,12 @@
     sudo systemctl start libvirtd
 ### Add User to _libvirt_ Group (Ability to Create System VMs)
     sudo usermod -a -G libvirt $(whoami)
+
+# Setting Up SSH Tunnel
+### Configuring the _sshd_config_
+##### In the SSH config file in `/etc/ssh/sshd_config` edit the `GatewayPorts` and `AllowTcpForwarding` lines to the following
+    GatewayPorts yes
+    AllowTcpForwarding yes
+### Restart the SSH service
+    sudo systemctl restart sshd
+    sudo systemctl status sshd
