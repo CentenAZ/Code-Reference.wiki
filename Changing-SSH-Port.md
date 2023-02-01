@@ -12,4 +12,4 @@ to
 
 In RHEL/Fedora, SELinux has to acknowledge the change in port.
 
-    sudo semanage port -a -t ssh_port_t -p TCP <port>
+    sudo semanage port -a -t ssh_port_t -p tcp <port>
