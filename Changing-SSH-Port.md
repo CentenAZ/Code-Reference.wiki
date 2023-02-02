@@ -18,3 +18,4 @@ In RHEL/Fedora, SELinux has to acknowledge the change in port.
 Add firewall rule
 
     sudo firewall-cmd --permanent --zone=public --add-port=<port>/tcp
+    sudo firewall-cmd --reload
