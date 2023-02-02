@@ -21,3 +21,12 @@
 ### Restart the SSH service
     sudo systemctl restart sshd
     sudo systemctl status sshd
+
+# Enabling Wake-on-LAN
+Remember to enable wake-on-lan capabilities in the BIOS.
+### Configuring the Linux network interfaces to enable Wake-on-LAN
+    # Temporarily enables wake-on-lan
+    sudo ethtool -s <interface> wol g
+    # Permanently enabled wake-on-lan
+    sudo nmcli connection modify <interface> 802-3-ethernet.wake-on-lan magic
+    sudo nmcli connection up 
